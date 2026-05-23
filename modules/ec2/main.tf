@@ -34,6 +34,7 @@ resource "aws_instance" "backend" {
   subnet_id                   = var.backend_subnet_id
   vpc_security_group_ids      = [var.backend_sg_id]
   key_name                    = var.ssh_key_name
+  associate_public_ip_address = true
   
 
   tags = {

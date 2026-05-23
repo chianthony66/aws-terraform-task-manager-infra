@@ -22,7 +22,7 @@ module "ec2" {
 
   project_name       = var.project_name
   frontend_subnet_id = module.vpc.public_subnet_ids[0]
-  backend_subnet_id  = module.vpc.private_subnet_ids[0]
+  backend_subnet_id  = module.vpc.public_subnet_ids[0]
   frontend_sg_id     = module.vpc.frontend_sg_id
   backend_sg_id      = module.vpc.backend_sg_id
   ssh_key_name       = var.ssh_key_name

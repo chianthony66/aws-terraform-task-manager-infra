@@ -1,0 +1,34 @@
+{
+  "db_endpoint": {
+    "sensitive": false,
+    "type": "string",
+    "value": "taskapp-tsa-terra-postgres.cpegu4asoowy.eu-west-1.rds.amazonaws.com:5432"
+  },
+  "project_context": {
+    "sensitive": false,
+    "type": [
+      "object",
+      {
+        "aws_region": "string",
+        "azs": [
+          "list",
+          "string"
+        ],
+        "project_name": "string"
+      }
+    ],
+    "value": {
+      "aws_region": "eu-west-1",
+      "azs": [
+        "eu-west-1a",
+        "eu-west-1b"
+      ],
+      "project_name": "taskapp-tsa-terra"
+    }
+  },
+  "vpc_id": {
+    "sensitive": false,
+    "type": "string",
+    "value": "vpc-05dc1e7da641262ab"
+  }
+}

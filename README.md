@@ -271,3 +271,11 @@ terraform destroy
 
 - **Clean Destruction Profiles:**  
   Development settings skip final database snapshots for faster teardown
+
+---
+
+# Author
+
+Anthony Chidi
+
+DevOps / Cloud Infrastructure Engineering Project
